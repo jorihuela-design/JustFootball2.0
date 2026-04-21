@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Futbol Elite Store</title>
+
+<style>
+    body {
+        margin: 0;
+        font-family: 'Segoe UI', sans-serif;
+        background: #0a0a0a;
+        color: white;
+    }
+
+    header {
+        background: linear-gradient(90deg, #000, #0f3d0f);
+        padding: 25px;
+        text-align: center;
+        border-bottom: 2px solid #00ff88;
+    }
+
+    header h1 {
+        margin: 0;
+        font-size: 2.5em;
+        color: #00ff88;
+        letter-spacing: 2px;
+    }
+
+    nav {
+        display: flex;
+        justify-content: center;
+        gap: 30px;
+        background: #111;
+        padding: 15px;
+    }
+
+    nav a {
+        color: #ccc;
+        text-decoration: none;
+        font-weight: bold;
+        transition: 0.3s;
+    }
+
+    nav a:hover {
+        color: #00ff88;
+    }
+
+    .banner {
+        background: url('https://images.unsplash.com/photo-1508098682722-e99c43a406b2') center/cover no-repeat;
+        height: 350px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .banner h2 {
+        background: rgba(0,0,0,0.7);
+        padding: 25px;
+        border-radius: 10px;
+        font-size: 1.8em;
+    }
+
+    .productos {
+        padding: 50px;
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+        gap: 25px;
+    }
+
+    .producto {
+        background: #121212;
+        border-radius: 15px;
+        overflow: hidden;
+        transition: 0.3s;
+        border: 1px solid #1f1f1f;
+    }
+
+    .producto:hover {
+        transform: translateY(-8px);
+        box-shadow: 0 10px 25px rgba(0,255,136,0.2);
+    }
+
+    .producto img {
+        width: 100%;
+        height: 220px;
+        object-fit: cover;
+    }
+
+    .info {
+        padding: 20px;
+        text-align: center;
+    }
+
+    .info h3 {
+        margin: 10px 0;
+    }
+
+    .precio {
+        color: #00ff88;
+        font-size: 1.2em;
+        margin: 10px 0;
+    }
+
+    button {
+        background: transparent;
+        border: 2px solid #00ff88;
+        color: #00ff88;
+        padding: 10px 20px;
+        cursor: pointer;
+        border-radius: 25px;
+        transition: 0.3s;
+    }
+
+    button:hover {
+        background: #00ff88;
+        color: black;
+    }
+
+    footer {
+        text-align: center;
+        padding: 20px;
+        background: #000;
+        margin-top: 40px;
+        border-top: 1px solid #222;
+    }
+</style>
+
+</head>
+
+<body>
+
+<header>
+    <h1>⚽ Futbol Elite Store</h1>
+</header>
+
+<nav>
+    <a href="#">Inicio</a>
+    <a href="#">Balones</a>
+    <a href="#">Tachones</a>
+    <a href="#">Jerseys</a>
+    <a href="#">Guantes</a>
+</nav>
+
+<section class="banner">
+    <h2>Juega como profesional 🔥</h2>
+</section>
+
+<section class="productos">
+
+    <!-- BALÓN -->
+    <div class="producto">
+        <img src="https://images.unsplash.com/photo-1614632537190-23e4146777db" alt="Balón">
+        <div class="info">
+            <h3>Balón Profesional</h3>
+            <p class="precio">$599 MXN</p>
+            <button>Comprar</button>
+        </div>
+    </div>
+
+    <!-- TACHONES PREDATOR -->
+    <div class="producto">
+        <img src="https://images.unsplash.com/photo-1600180758890-6b94519a8ba6" alt="Tachones Adidas Predator">
+        <div class="info">
+            <h3>Tachones Predator</h3>
+            <p class="precio">$1,499 MXN</p>
+            <button>Comprar</button>
+        </div>
+    </div>
+
+    <!-- JERSEY AMÉRICA -->
+    <div class="producto">
+        <img src="https://images.unsplash.com/photo-1600185365483-26d7a4cc7519" alt="Jersey América">
+        <div class="info">
+            <h3>Jersey Club América</h3>
+            <p class="precio">$899 MXN</p>
+            <button>Comprar</button>
+        </div>
+    </div>
+
+    <!-- GUANTES -->
+    <div class="producto">
+        <img src="https://images.unsplash.com/photo-1626248801379-51a0748a5f96" alt="Guantes de portero">
+        <div class="info">
+            <h3>Guantes de Portero</h3>
+            <p class="precio">$799 MXN</p>
+            <button>Comprar</button>
+        </div>
+    </div>
+
+</section>
+
+<footer>
+    <p>© 2026 Futbol Elite Store</p>
+</footer>
+
+</body>
+</html>
